@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the isoimagewriter package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: isoimagewriter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-28 00:48+0000\n"
-"PO-Revision-Date: 2026-11-11 12:48+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -46,7 +47,7 @@ msgstr "Neizdevās piešķirt atmiņu buferim."
 #: isoimagewriter/imagewriter.cpp:79
 #, kde-format
 msgid "Failed to open the image file: %1"
-msgstr "Neizdevās rakstīšanai atvērt attēla datni: %1"
+msgstr "Neizdevās atvērt tēla datni: %1"
 
 #: isoimagewriter/imagewriter.cpp:86 isoimagewriter/imagewriter.cpp:91
 #: isoimagewriter/imagewriter.cpp:96
@@ -139,7 +140,7 @@ msgid ""
 "Failed to read the image file:\n"
 "%1"
 msgstr ""
-"Neizdevās nolasīt attēla datni:\n"
+"Neizdevās nolasīt tēla datni:\n"
 "%1"
 
 #: isoimagewriter/imagewriter.cpp:295
@@ -158,13 +159,13 @@ msgid ""
 "To be able to store data on this device again, please, use the button \"Wipe "
 "USB Disk\"."
 msgstr ""
-"Lai varētu atkal saglabāt datus šajā ierīce, izmantojiet pogu „Notīrīt USB "
+"Lai varētu atkal saglabāt datus šajā ierīcē, izmantojiet pogu „Notīrīt USB "
 "disku“."
 
 #: isoimagewriter/isoverifier.cpp:62
 #, kde-format
 msgid "Could not verify as a known distro image."
-msgstr "Neizdevās pārbaudīt zināmu distributīva attēlu."
+msgstr "Neizdevās verificēt kā zināmas distribūcijas tēlu."
 
 #: isoimagewriter/isoverifier.cpp:74
 #, kde-format
@@ -174,7 +175,7 @@ msgstr "SHA256 kontrolsumma"
 #: isoimagewriter/isoverifier.cpp:75
 #, kde-format
 msgid "Paste the SHA256 checksum for this ISO:"
-msgstr "Ielīmēt šī ISO SHA 256 kontrolsummu:"
+msgstr "Ielīmējiet šī ISO SHA256 kontrolsummu:"
 
 #: isoimagewriter/isoverifier.cpp:133
 #, kde-format
@@ -192,7 +193,7 @@ msgstr "Neizdevās atvērt paraksta datni"
 #: isoimagewriter/isoverifier.cpp:146
 #, kde-format
 msgid "Could not open ISO image"
-msgstr "Neizdevās atvērt ISO attēlu"
+msgstr "Neizdevās atvērt ISO tēlu"
 
 #: isoimagewriter/isoverifier.cpp:166 isoimagewriter/isoverifier.cpp:241
 #, kde-format
@@ -224,7 +225,7 @@ msgstr "Neizdevās atrast kontrolsummu SHA256SUMS datnē"
 #: isoimagewriter/isoverifier.cpp:207 isoimagewriter/isoverifier.cpp:260
 #, kde-format
 msgid "Could not read ISO image"
-msgstr "Neizdevās nolasīt ISO attēlu"
+msgstr "Neizdevās nolasīt ISO tēlu"
 
 #: isoimagewriter/isoverifier.cpp:211 isoimagewriter/isoverifier.cpp:264
 #, kde-format
@@ -242,7 +243,7 @@ msgid ""
 "Could not find SHA256SUMS.gpg, please download PGP signature file to same "
 "directory."
 msgstr ""
-"Neizdevās atrast SHA256SUMS.gpg, lejupielādējiet PGP paraksta datni tajā "
+"Neizdevās atrast SHA256SUMS.gpg. Lejupielādējiet PGP paraksta datni tajā "
 "pašā mapē."
 
 #: isoimagewriter/isoverifier.cpp:273
@@ -258,12 +259,12 @@ msgstr "Nepieciešama SHA256 kontrolsumma"
 #: isoimagewriter/mainapplication.cpp:27
 #, kde-format
 msgid "ISO Image Writer"
-msgstr "ISO attēlu rakstītājs"
+msgstr "ISO tēlu rakstītājs"
 
 #: isoimagewriter/mainapplication.cpp:29
 #, kde-format
 msgid "Write an ISO Image to a USB Disk"
-msgstr "Rakstīt ISO attēlu USB diskā"
+msgstr "Rakstīt ISO tēlu USB diskā"
 
 #: isoimagewriter/mainapplication.cpp:31
 #, kde-format
@@ -297,7 +298,7 @@ msgstr "Atveramā ISO datne"
 #: isoimagewriter/mainwindow.cpp:85
 #, kde-format
 msgid "KDE ISO Image Writer"
-msgstr "KDE ISO attēlu rakstītājs"
+msgstr "KDE ISO tēlu rakstītājs"
 
 #: isoimagewriter/mainwindow.cpp:85
 #, kde-format
@@ -307,7 +308,7 @@ msgstr "Ātrs un vienkāršs veids sāknējamu USB zibatmiņu izveidošanai."
 #: isoimagewriter/mainwindow.cpp:113
 #, kde-format
 msgid "Path to ISO image..."
-msgstr "Ceļš uz ISO attēlu..."
+msgstr "Ceļš uz ISO tēlu..."
 
 #: isoimagewriter/mainwindow.cpp:124
 #, kde-format
@@ -317,7 +318,7 @@ msgstr "Izveidot"
 #: isoimagewriter/mainwindow.cpp:144
 #, kde-format
 msgid "ISO image:"
-msgstr "ISO attēls:"
+msgstr "ISO tēls:"
 
 #: isoimagewriter/mainwindow.cpp:147
 #, kde-format
@@ -366,7 +367,7 @@ msgid ""
 msgstr ""
 "Veido jūsu USB zibatmiņu.\n"
 "\n"
-"Tas var aizņemt kādu laiku atkarībā no ISO attēla datnes izmēra un datu "
+"Tas var aizņemt kādu laiku atkarībā no ISO tēla datnes izmēra un datu "
 "pārraides ātruma."
 
 #: isoimagewriter/mainwindow.cpp:223
@@ -392,12 +393,12 @@ msgstr "Aizvērt"
 #: isoimagewriter/mainwindow.cpp:274
 #, kde-format
 msgid "Failed to open the image file:"
-msgstr "Neizdevās atvērt attēla datni:"
+msgstr "Neizdevās atvērt tēla datni:"
 
 #: isoimagewriter/mainwindow.cpp:289
 #, kde-format
 msgid "Verifying ISO image"
-msgstr "Pārbauda ISO attēlu"
+msgstr "Pārbauda ISO tēlu"
 
 #: isoimagewriter/mainwindow.cpp:369
 #, kde-format
@@ -417,7 +418,7 @@ msgstr "Notiek rakstīšana, vai to pārtraukt?"
 #: isoimagewriter/mainwindow.cpp:478
 #, kde-format
 msgid "Disk Images (%1)"
-msgstr "Disku attēli (%1)"
+msgstr "Disku tēli (%1)"
 
 #: isoimagewriter/mainwindow.cpp:479
 #, kde-format
@@ -427,12 +428,12 @@ msgstr "Visas datnes (%1)"
 #: isoimagewriter/mainwindow.cpp:480
 #, kde-format
 msgid "Select image to flash"
-msgstr "Atlasiet ierakstāmo attēlu"
+msgstr "Atlasiet ierakstāmo tēlu"
 
 #: isoimagewriter/mainwindow.cpp:510
 #, kde-format
 msgid "Downloading ISO image"
-msgstr "Lejupielādē ISO attēlu"
+msgstr "Lejupielādē ISO tēlu"
 
 #: isoimagewriter/mainwindow.cpp:529
 #, kde-format
@@ -447,10 +448,10 @@ msgid ""
 "\n"
 "Image size: %1 (%2 b)"
 msgstr ""
-"Nav zināms atlasītā diska attēla izmērs. Pārbaudiet, vai tam pietiks vietas "
-"pirms turpināt.\n"
+"Atlasītā diska izmērs nav zināms. Pirms rakstīšanas pārbaudiet, vai tēls "
+"tajā ietilps.\n"
 "\n"
-"Attēla izmērs: %1 (%2 b)"
+"Tēla izmērs: %1 (%2 b)"
 
 #: isoimagewriter/mainwindow.cpp:541 isoimagewriter/mainwindow.cpp:601
 #, kde-format
@@ -465,25 +466,25 @@ msgid ""
 "Image size: %1 (%2 b)\n"
 "Disk size: %3 (%4 b)"
 msgstr ""
-"Attēls ir lielāks par atlasīto ierīci!\n"
+"Tēls ir lielāks par atlasīto ierīci!\n"
 "\n"
-"Attēla izmērs: %1 (%2 b)\n"
+"Tēla izmērs: %1 (%2 b)\n"
 "Zibatmiņas izmērs: %3 (%4 b)"
 
 #: isoimagewriter/mainwindow.cpp:629
 #, kde-format
 msgid "The ISO image is valid"
-msgstr "ISO attēls ir derīgs"
+msgstr "ISO tēls ir derīgs"
 
 #: isoimagewriter/mainwindow.cpp:636
 #, kde-format
 msgid "Could not find the key to verify the ISO image"
-msgstr "Neizdevās atrast atslēgu ISO attēl pārbaudei"
+msgstr "Neizdevās atrast atslēgu ISO tēla pārbaudei"
 
 #: isoimagewriter/mainwindow.cpp:638
 #, kde-format
 msgid "Could not verify ISO image"
-msgstr "Neizdevās pārbaudīt ISO attēlu"
+msgstr "Neizdevās pārbaudīt ISO tēlu"
 
 #: isoimagewriter/mainwindow.cpp:639
 #, kde-format
@@ -493,7 +494,7 @@ msgstr "ISO pārbaude neizdevās"
 #: isoimagewriter/physicaldevice.cpp:56
 #, kde-format
 msgid "Could not acquire lock:"
-msgstr "Neizdodas slēgt datni:"
+msgstr "Neizdevās iegūt slēgumu:"
 
 #: isoimagewriter/platform_win.cpp:94
 #, kde-format
@@ -513,7 +514,7 @@ msgstr "Neizdevās iegūt informāciju par USB zibatmiņām."
 #: isoimagewriter/platform_win.cpp:160
 #, kde-format
 msgid "Failed to query list of partitions."
-msgstr "Neizdevās iegūt informāciju par nodalījumu sarakstu"
+msgstr "Neizdevās iegūt informāciju par nodalījumu sarakstu."
 
 #: isoimagewriter/platform_win.cpp:192
 #, kde-format
