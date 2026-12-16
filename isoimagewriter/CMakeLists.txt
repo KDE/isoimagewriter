@@ -78,6 +78,7 @@ target_link_libraries(isoimagewriter
     KF6::WidgetsAddons
     KF6::IconThemes
     KF6::Crash
+    KF6::GuiAddons
     KF6::Archive
     KF6::Solid
 )

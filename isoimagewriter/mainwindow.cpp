@@ -27,6 +27,7 @@
 #include <KIconLoader>
 #include <KPixmapSequence>
 #include <KLocalizedString>
+#include <KSystemInhibitor>
 #include "isolineedit.h"
 
 #include <KPixmapSequenceLoader>
@@ -380,6 +381,11 @@ void MainWindow::writeToDevice(bool zeroing)
 
     ImageWriter* writer = new ImageWriter(zeroing ? "" : m_isoImagePath, selectedDevice);
     QThread *writerThread = new QThread(this);
+
+    new KSystemInhibitor(zeroing ? i18n("Wiping a USB drive") : i18n("Writing an image to a USB drive"),
+                         KSystemInhibitor::Type::Suspend,
+                         windowHandle(),
+                         writerThread);
 
     // Connect start and end signals
     connect(writerThread, &QThread::started, writer, &ImageWriter::writeImage);
