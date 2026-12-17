@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-28 00:48+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2024-09-19 15:06+0300\n"
 "Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -302,39 +302,39 @@ msgstr "Jonathan Riddell"
 msgid "ISO file to open"
 msgstr "ISO αρχείο για άνοιγμα"
 
-#: isoimagewriter/mainwindow.cpp:85
+#: isoimagewriter/mainwindow.cpp:86
 #, kde-format
 msgid "KDE ISO Image Writer"
 msgstr "Εγγραφέας εικόνων ISO του KDE"
 
-#: isoimagewriter/mainwindow.cpp:85
+#: isoimagewriter/mainwindow.cpp:86
 #, kde-format
 msgid "A quick and simple way to create a bootable USB drive."
 msgstr "Ένας γρήγορος και απλός τρόπος για τη δημιουργία bootable USB."
 
-#: isoimagewriter/mainwindow.cpp:113
+#: isoimagewriter/mainwindow.cpp:114
 #, kde-format
 msgid "Path to ISO image..."
 msgstr "Διαδρομή προς την εικόνα ISO..."
 
-#: isoimagewriter/mainwindow.cpp:124
+#: isoimagewriter/mainwindow.cpp:125
 #, kde-format
 msgid "Create"
 msgstr "Δημιουργία"
 
-#: isoimagewriter/mainwindow.cpp:144
+#: isoimagewriter/mainwindow.cpp:145
 #, fuzzy, kde-format
 #| msgid "Image:"
 msgid "ISO image:"
 msgstr "Εικόνα:"
 
-#: isoimagewriter/mainwindow.cpp:147
+#: isoimagewriter/mainwindow.cpp:148
 #, fuzzy, kde-format
 #| msgid "To this USB drive:"
 msgid "USB drive:"
 msgstr "Σε αυτήν τη συσκευή USB:"
 
-#: isoimagewriter/mainwindow.cpp:165
+#: isoimagewriter/mainwindow.cpp:166
 #, kde-format
 msgid ""
 "Everything on the USB drive will be overwritten.\n"
@@ -345,12 +345,12 @@ msgstr ""
 "\n"
 "Θέλετε να συνεχίσετε;"
 
-#: isoimagewriter/mainwindow.cpp:171
+#: isoimagewriter/mainwindow.cpp:172
 #, kde-format
 msgid "Downloading %1..."
 msgstr "Γίνεται λήψη %1..."
 
-#: isoimagewriter/mainwindow.cpp:184 isoimagewriter/mainwindow.cpp:222
+#: isoimagewriter/mainwindow.cpp:185 isoimagewriter/mainwindow.cpp:223
 #, fuzzy, kde-format
 #| msgctxt "Progress percent value"
 #| msgid "%1%"
@@ -358,17 +358,17 @@ msgctxt "Progress percent value"
 msgid "%p%"
 msgstr "%1%"
 
-#: isoimagewriter/mainwindow.cpp:190
+#: isoimagewriter/mainwindow.cpp:191
 #, kde-format
 msgid "Abort"
 msgstr "Εγκατάλειψη"
 
-#: isoimagewriter/mainwindow.cpp:193
+#: isoimagewriter/mainwindow.cpp:194
 #, kde-format
 msgid "Continue"
 msgstr "Συνέχεια"
 
-#: isoimagewriter/mainwindow.cpp:215
+#: isoimagewriter/mainwindow.cpp:216
 #, kde-format
 msgid ""
 "Your USB drive is being created.\n"
@@ -381,77 +381,89 @@ msgstr ""
 "Αυτό ίσως χρειαστεί κάποιο χρόνο ανάλογα με το μέγεθος του αρχείου της "
 "εικόνας ISO και της ταχύτητας μεταφοράς."
 
-#: isoimagewriter/mainwindow.cpp:223
+#: isoimagewriter/mainwindow.cpp:224
 #, kde-format
 msgid "Cancel"
 msgstr "Ακύρωση"
 
-#: isoimagewriter/mainwindow.cpp:239
+#: isoimagewriter/mainwindow.cpp:240
 #, kde-format
 msgid "Your live USB flash drive is now complete and ready to use!"
 msgstr "Η συσκευή USB flash είναι τώρα πλήρης και έτοιμη για χρήση!"
 
-#: isoimagewriter/mainwindow.cpp:246
+#: isoimagewriter/mainwindow.cpp:247
 #, kde-format
 msgid "Back"
 msgstr "Πίσω"
 
-#: isoimagewriter/mainwindow.cpp:249
+#: isoimagewriter/mainwindow.cpp:250
 #, kde-format
 msgid "Close"
 msgstr "Κλείσιμο"
 
-#: isoimagewriter/mainwindow.cpp:274
+#: isoimagewriter/mainwindow.cpp:275
 #, kde-format
 msgid "Failed to open the image file:"
 msgstr "Αποτυχία ανοίγματος του αρχείου εικόνας:"
 
-#: isoimagewriter/mainwindow.cpp:289
+#: isoimagewriter/mainwindow.cpp:290
 #, kde-format
 msgid "Verifying ISO image"
 msgstr "Επαλήθευση εικόνας ISO"
 
-#: isoimagewriter/mainwindow.cpp:369
+#: isoimagewriter/mainwindow.cpp:370
 #, kde-format
 msgid "Please plug in a USB drive"
 msgstr "Συνδέστε μια USB συσκευή"
 
-#: isoimagewriter/mainwindow.cpp:461
+#: isoimagewriter/mainwindow.cpp:385
+#, fuzzy, kde-format
+#| msgid "Please plug in a USB drive"
+msgid "Wiping a USB drive"
+msgstr "Συνδέστε μια USB συσκευή"
+
+#: isoimagewriter/mainwindow.cpp:385
+#, fuzzy, kde-format
+#| msgid "Write an ISO Image to a USB Disk"
+msgid "Writing an image to a USB drive"
+msgstr "Εγγραφή εικόνας δίσκου ISO σε USB δίσκο"
+
+#: isoimagewriter/mainwindow.cpp:467
 #, kde-format
 msgid "Cancel?"
 msgstr "Να ακυρωθεί;"
 
-#: isoimagewriter/mainwindow.cpp:462
+#: isoimagewriter/mainwindow.cpp:468
 #, kde-format
 msgid "Writing is in progress, abort it?"
 msgstr "Η εγγραφή είναι σε εξέλιξη, να εγκαταλειφθεί;"
 
-#: isoimagewriter/mainwindow.cpp:478
+#: isoimagewriter/mainwindow.cpp:484
 #, kde-format
 msgid "Disk Images (%1)"
 msgstr "Εικόνες δίσκων (%1)"
 
-#: isoimagewriter/mainwindow.cpp:479
+#: isoimagewriter/mainwindow.cpp:485
 #, kde-format
 msgid "All Files (%1)"
 msgstr "Όλα τα αρχεία (%1)"
 
-#: isoimagewriter/mainwindow.cpp:480
+#: isoimagewriter/mainwindow.cpp:486
 #, kde-format
 msgid "Select image to flash"
 msgstr "Επιλογή εικόνας για τη συσκευή flash"
 
-#: isoimagewriter/mainwindow.cpp:510
+#: isoimagewriter/mainwindow.cpp:516
 #, kde-format
 msgid "Downloading ISO image"
 msgstr "Λήψη εικόνας ISO"
 
-#: isoimagewriter/mainwindow.cpp:529
+#: isoimagewriter/mainwindow.cpp:535
 #, kde-format
 msgid "Unknown Disk Size"
 msgstr "Άγνωστο μέγεθος δίσκου"
 
-#: isoimagewriter/mainwindow.cpp:530
+#: isoimagewriter/mainwindow.cpp:536
 #, kde-format
 msgid ""
 "The selected disk is of unknown size, please check the image will fit before "
@@ -464,12 +476,12 @@ msgstr ""
 "\n"
 "Μέγεθος εικόνας: %1 (%2 b)"
 
-#: isoimagewriter/mainwindow.cpp:541 isoimagewriter/mainwindow.cpp:601
+#: isoimagewriter/mainwindow.cpp:547 isoimagewriter/mainwindow.cpp:607
 #, kde-format
 msgid "Error"
 msgstr "Σφάλμα"
 
-#: isoimagewriter/mainwindow.cpp:542
+#: isoimagewriter/mainwindow.cpp:548
 #, kde-format
 msgid ""
 "The image is larger than your selected device!\n"
@@ -482,22 +494,22 @@ msgstr ""
 "Μέγεθος εικόνας: %1 (%2 b)\n"
 "Μέγεθος δίσκου: %3 (%4 b)"
 
-#: isoimagewriter/mainwindow.cpp:629
+#: isoimagewriter/mainwindow.cpp:635
 #, kde-format
 msgid "The ISO image is valid"
 msgstr "Η εικόνα ISO είναι έγκυρη"
 
-#: isoimagewriter/mainwindow.cpp:636
+#: isoimagewriter/mainwindow.cpp:642
 #, kde-format
 msgid "Could not find the key to verify the ISO image"
 msgstr "Αδυναμία εύρεσης του κλειδιού για επιβεβαίωση της εικόνας ISO"
 
-#: isoimagewriter/mainwindow.cpp:638
+#: isoimagewriter/mainwindow.cpp:644
 #, kde-format
 msgid "Could not verify ISO image"
 msgstr "Αδυναμία επιβεβαίωσης της εικόνας ISO"
 
-#: isoimagewriter/mainwindow.cpp:639
+#: isoimagewriter/mainwindow.cpp:645
 #, kde-format
 msgid "ISO Verification failed"
 msgstr "Αποτυχία επιβεβαίωσης του ISO"

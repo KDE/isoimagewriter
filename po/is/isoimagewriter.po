@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: isoimagewriter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-28 00:48+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2026-10-12 12:06+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -292,37 +292,37 @@ msgstr "Jonathan Riddell"
 msgid "ISO file to open"
 msgstr "ISO-skrá sem á að opna"
 
-#: isoimagewriter/mainwindow.cpp:85
+#: isoimagewriter/mainwindow.cpp:86
 #, kde-format
 msgid "KDE ISO Image Writer"
 msgstr "ISO-diskmyndaskrifari frá KDE"
 
-#: isoimagewriter/mainwindow.cpp:85
+#: isoimagewriter/mainwindow.cpp:86
 #, kde-format
 msgid "A quick and simple way to create a bootable USB drive."
 msgstr "Fljótleg og einföld leið til að útbúa keyranleg USB-drif."
 
-#: isoimagewriter/mainwindow.cpp:113
+#: isoimagewriter/mainwindow.cpp:114
 #, kde-format
 msgid "Path to ISO image..."
 msgstr "Slóð að ISO-diskmynd..."
 
-#: isoimagewriter/mainwindow.cpp:124
+#: isoimagewriter/mainwindow.cpp:125
 #, kde-format
 msgid "Create"
 msgstr "Útbúa"
 
-#: isoimagewriter/mainwindow.cpp:144
+#: isoimagewriter/mainwindow.cpp:145
 #, kde-format
 msgid "ISO image:"
 msgstr "ISO-diskmynd:"
 
-#: isoimagewriter/mainwindow.cpp:147
+#: isoimagewriter/mainwindow.cpp:148
 #, kde-format
 msgid "USB drive:"
 msgstr "USB-drif:"
 
-#: isoimagewriter/mainwindow.cpp:165
+#: isoimagewriter/mainwindow.cpp:166
 #, kde-format
 msgid ""
 "Everything on the USB drive will be overwritten.\n"
@@ -333,28 +333,28 @@ msgstr ""
 "\n"
 "Viltu halda áfram?"
 
-#: isoimagewriter/mainwindow.cpp:171
+#: isoimagewriter/mainwindow.cpp:172
 #, kde-format
 msgid "Downloading %1..."
 msgstr "Sæki %1..."
 
-#: isoimagewriter/mainwindow.cpp:184 isoimagewriter/mainwindow.cpp:222
+#: isoimagewriter/mainwindow.cpp:185 isoimagewriter/mainwindow.cpp:223
 #, kde-format
 msgctxt "Progress percent value"
 msgid "%p%"
 msgstr "%p%"
 
-#: isoimagewriter/mainwindow.cpp:190
+#: isoimagewriter/mainwindow.cpp:191
 #, kde-format
 msgid "Abort"
 msgstr "Hætta"
 
-#: isoimagewriter/mainwindow.cpp:193
+#: isoimagewriter/mainwindow.cpp:194
 #, kde-format
 msgid "Continue"
 msgstr "Halda áfram"
 
-#: isoimagewriter/mainwindow.cpp:215
+#: isoimagewriter/mainwindow.cpp:216
 #, kde-format
 msgid ""
 "Your USB drive is being created.\n"
@@ -367,77 +367,89 @@ msgstr ""
 "Þetta getur tekið nokkurn tíma og fer það eftir stærð ISO-"
 "diskmyndarskrárinnar og flutningshraða."
 
-#: isoimagewriter/mainwindow.cpp:223
+#: isoimagewriter/mainwindow.cpp:224
 #, kde-format
 msgid "Cancel"
 msgstr "Hætta við"
 
-#: isoimagewriter/mainwindow.cpp:239
+#: isoimagewriter/mainwindow.cpp:240
 #, kde-format
 msgid "Your live USB flash drive is now complete and ready to use!"
 msgstr "Keyranlega USB-drifið þitt er núna tilbúið til notkunar!"
 
-#: isoimagewriter/mainwindow.cpp:246
+#: isoimagewriter/mainwindow.cpp:247
 #, kde-format
 msgid "Back"
 msgstr "Til baka"
 
-#: isoimagewriter/mainwindow.cpp:249
+#: isoimagewriter/mainwindow.cpp:250
 #, kde-format
 msgid "Close"
 msgstr "Loka"
 
-#: isoimagewriter/mainwindow.cpp:274
+#: isoimagewriter/mainwindow.cpp:275
 #, kde-format
 msgid "Failed to open the image file:"
 msgstr "Mistókst að opna diskmyndarskrána:"
 
-#: isoimagewriter/mainwindow.cpp:289
+#: isoimagewriter/mainwindow.cpp:290
 #, kde-format
 msgid "Verifying ISO image"
 msgstr "Sannprófa ISO-diskmynd"
 
-#: isoimagewriter/mainwindow.cpp:369
+#: isoimagewriter/mainwindow.cpp:370
 #, kde-format
 msgid "Please plug in a USB drive"
 msgstr "Tengdu inn USB-drif"
 
-#: isoimagewriter/mainwindow.cpp:461
+#: isoimagewriter/mainwindow.cpp:385
+#, fuzzy, kde-format
+#| msgid "Please plug in a USB drive"
+msgid "Wiping a USB drive"
+msgstr "Tengdu inn USB-drif"
+
+#: isoimagewriter/mainwindow.cpp:385
+#, fuzzy, kde-format
+#| msgid "Write an ISO Image to a USB Disk"
+msgid "Writing an image to a USB drive"
+msgstr "Skrifaðu ISO-diskmynd á USB-disk"
+
+#: isoimagewriter/mainwindow.cpp:467
 #, kde-format
 msgid "Cancel?"
 msgstr "Hætta við?"
 
-#: isoimagewriter/mainwindow.cpp:462
+#: isoimagewriter/mainwindow.cpp:468
 #, kde-format
 msgid "Writing is in progress, abort it?"
 msgstr "Skrifun er í gangi, hætta við hana?"
 
-#: isoimagewriter/mainwindow.cpp:478
+#: isoimagewriter/mainwindow.cpp:484
 #, kde-format
 msgid "Disk Images (%1)"
 msgstr "Diskmyndir (%1)"
 
-#: isoimagewriter/mainwindow.cpp:479
+#: isoimagewriter/mainwindow.cpp:485
 #, kde-format
 msgid "All Files (%1)"
 msgstr "Allar skrár (%1)"
 
-#: isoimagewriter/mainwindow.cpp:480
+#: isoimagewriter/mainwindow.cpp:486
 #, kde-format
 msgid "Select image to flash"
 msgstr "Veldu diskmynd til að skrifa"
 
-#: isoimagewriter/mainwindow.cpp:510
+#: isoimagewriter/mainwindow.cpp:516
 #, kde-format
 msgid "Downloading ISO image"
 msgstr "Sæki ISO-diskmynd"
 
-#: isoimagewriter/mainwindow.cpp:529
+#: isoimagewriter/mainwindow.cpp:535
 #, kde-format
 msgid "Unknown Disk Size"
 msgstr "Óþekkt diskstærð"
 
-#: isoimagewriter/mainwindow.cpp:530
+#: isoimagewriter/mainwindow.cpp:536
 #, kde-format
 msgid ""
 "The selected disk is of unknown size, please check the image will fit before "
@@ -450,12 +462,12 @@ msgstr ""
 "\n"
 "Stærð diskmyndar: %1 (%2 b)"
 
-#: isoimagewriter/mainwindow.cpp:541 isoimagewriter/mainwindow.cpp:601
+#: isoimagewriter/mainwindow.cpp:547 isoimagewriter/mainwindow.cpp:607
 #, kde-format
 msgid "Error"
 msgstr "Villa"
 
-#: isoimagewriter/mainwindow.cpp:542
+#: isoimagewriter/mainwindow.cpp:548
 #, kde-format
 msgid ""
 "The image is larger than your selected device!\n"
@@ -468,22 +480,22 @@ msgstr ""
 "Stærð diskmyndar: %1 (%2 b)\n"
 "Stærð disks: %3 (%4 b)"
 
-#: isoimagewriter/mainwindow.cpp:629
+#: isoimagewriter/mainwindow.cpp:635
 #, kde-format
 msgid "The ISO image is valid"
 msgstr "ISO-diskmyndin er gild"
 
-#: isoimagewriter/mainwindow.cpp:636
+#: isoimagewriter/mainwindow.cpp:642
 #, kde-format
 msgid "Could not find the key to verify the ISO image"
 msgstr "Tókst ekki að finna lykilinn til að sannprófa ISO-diskmyndina"
 
-#: isoimagewriter/mainwindow.cpp:638
+#: isoimagewriter/mainwindow.cpp:644
 #, kde-format
 msgid "Could not verify ISO image"
 msgstr "Tókst ekki að sannprófa ISO-diskmynd"
 
-#: isoimagewriter/mainwindow.cpp:639
+#: isoimagewriter/mainwindow.cpp:645
 #, kde-format
 msgid "ISO Verification failed"
 msgstr "Sannvottun ISO-diskmyndar mistókst"

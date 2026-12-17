@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: imagewriter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-28 00:48+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2024-02-25 00:08+0900\n"
 "Last-Translator: Tarot Osuji <tarot@sdf.org>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -298,39 +298,39 @@ msgstr "Jonathan Riddell"
 msgid "ISO file to open"
 msgstr "開く ISO ファイル"
 
-#: isoimagewriter/mainwindow.cpp:85
+#: isoimagewriter/mainwindow.cpp:86
 #, kde-format
 msgid "KDE ISO Image Writer"
 msgstr "KDE ISO イメージライター"
 
-#: isoimagewriter/mainwindow.cpp:85
+#: isoimagewriter/mainwindow.cpp:86
 #, kde-format
 msgid "A quick and simple way to create a bootable USB drive."
 msgstr "起動可能 USB ドライブを素早く簡単に作成する方法です。"
 
-#: isoimagewriter/mainwindow.cpp:113
+#: isoimagewriter/mainwindow.cpp:114
 #, kde-format
 msgid "Path to ISO image..."
 msgstr "ISO イメージへのパス..."
 
-#: isoimagewriter/mainwindow.cpp:124
+#: isoimagewriter/mainwindow.cpp:125
 #, kde-format
 msgid "Create"
 msgstr "作成"
 
-#: isoimagewriter/mainwindow.cpp:144
+#: isoimagewriter/mainwindow.cpp:145
 #, fuzzy, kde-format
 #| msgid "Write this ISO image:"
 msgid "ISO image:"
 msgstr "この ISO イメージを書き込む:"
 
-#: isoimagewriter/mainwindow.cpp:147
+#: isoimagewriter/mainwindow.cpp:148
 #, fuzzy, kde-format
 #| msgid "To this USB drive:"
 msgid "USB drive:"
 msgstr "この USB ドライブに:"
 
-#: isoimagewriter/mainwindow.cpp:165
+#: isoimagewriter/mainwindow.cpp:166
 #, kde-format
 msgid ""
 "Everything on the USB drive will be overwritten.\n"
@@ -341,28 +341,28 @@ msgstr ""
 "\n"
 "続行しますか？"
 
-#: isoimagewriter/mainwindow.cpp:171
+#: isoimagewriter/mainwindow.cpp:172
 #, kde-format
 msgid "Downloading %1..."
 msgstr "%1 をダウンロード中..."
 
-#: isoimagewriter/mainwindow.cpp:184 isoimagewriter/mainwindow.cpp:222
+#: isoimagewriter/mainwindow.cpp:185 isoimagewriter/mainwindow.cpp:223
 #, kde-format
 msgctxt "Progress percent value"
 msgid "%p%"
 msgstr "%p%"
 
-#: isoimagewriter/mainwindow.cpp:190
+#: isoimagewriter/mainwindow.cpp:191
 #, kde-format
 msgid "Abort"
 msgstr "中止"
 
-#: isoimagewriter/mainwindow.cpp:193
+#: isoimagewriter/mainwindow.cpp:194
 #, kde-format
 msgid "Continue"
 msgstr "続行"
 
-#: isoimagewriter/mainwindow.cpp:215
+#: isoimagewriter/mainwindow.cpp:216
 #, kde-format
 msgid ""
 "Your USB drive is being created.\n"
@@ -374,77 +374,89 @@ msgstr ""
 "\n"
 "ISO イメージファイルのサイズや転送速度によっては時間がかかる場合があります。"
 
-#: isoimagewriter/mainwindow.cpp:223
+#: isoimagewriter/mainwindow.cpp:224
 #, kde-format
 msgid "Cancel"
 msgstr "キャンセル"
 
-#: isoimagewriter/mainwindow.cpp:239
+#: isoimagewriter/mainwindow.cpp:240
 #, kde-format
 msgid "Your live USB flash drive is now complete and ready to use!"
 msgstr "ライブ USB フラッシュドライブが完成し、使用する準備ができました!"
 
-#: isoimagewriter/mainwindow.cpp:246
+#: isoimagewriter/mainwindow.cpp:247
 #, kde-format
 msgid "Back"
 msgstr "戻る"
 
-#: isoimagewriter/mainwindow.cpp:249
+#: isoimagewriter/mainwindow.cpp:250
 #, kde-format
 msgid "Close"
 msgstr "閉じる"
 
-#: isoimagewriter/mainwindow.cpp:274
+#: isoimagewriter/mainwindow.cpp:275
 #, kde-format
 msgid "Failed to open the image file:"
 msgstr "イメージファイルを開けませんでした:"
 
-#: isoimagewriter/mainwindow.cpp:289
+#: isoimagewriter/mainwindow.cpp:290
 #, kde-format
 msgid "Verifying ISO image"
 msgstr "ISO イメージを検証中"
 
-#: isoimagewriter/mainwindow.cpp:369
+#: isoimagewriter/mainwindow.cpp:370
 #, kde-format
 msgid "Please plug in a USB drive"
 msgstr "USB ドライブを接続してください"
 
-#: isoimagewriter/mainwindow.cpp:461
+#: isoimagewriter/mainwindow.cpp:385
+#, fuzzy, kde-format
+#| msgid "Please plug in a USB drive"
+msgid "Wiping a USB drive"
+msgstr "USB ドライブを接続してください"
+
+#: isoimagewriter/mainwindow.cpp:385
+#, fuzzy, kde-format
+#| msgid "Write an ISO Image to a USB Disk"
+msgid "Writing an image to a USB drive"
+msgstr "ISO イメージを USB ディスクに書き込む"
+
+#: isoimagewriter/mainwindow.cpp:467
 #, kde-format
 msgid "Cancel?"
 msgstr "キャンセル？"
 
-#: isoimagewriter/mainwindow.cpp:462
+#: isoimagewriter/mainwindow.cpp:468
 #, kde-format
 msgid "Writing is in progress, abort it?"
 msgstr "書き込みが進行中ですが、中止しますか？"
 
-#: isoimagewriter/mainwindow.cpp:478
+#: isoimagewriter/mainwindow.cpp:484
 #, kde-format
 msgid "Disk Images (%1)"
 msgstr "ディスクイメージ (%1)"
 
-#: isoimagewriter/mainwindow.cpp:479
+#: isoimagewriter/mainwindow.cpp:485
 #, kde-format
 msgid "All Files (%1)"
 msgstr "すべてのファイル (%1)"
 
-#: isoimagewriter/mainwindow.cpp:480
+#: isoimagewriter/mainwindow.cpp:486
 #, kde-format
 msgid "Select image to flash"
 msgstr "フラッシュするイメージを選択"
 
-#: isoimagewriter/mainwindow.cpp:510
+#: isoimagewriter/mainwindow.cpp:516
 #, kde-format
 msgid "Downloading ISO image"
 msgstr "ISO イメージをダウンロード中"
 
-#: isoimagewriter/mainwindow.cpp:529
+#: isoimagewriter/mainwindow.cpp:535
 #, kde-format
 msgid "Unknown Disk Size"
 msgstr "不明なディスクサイズ"
 
-#: isoimagewriter/mainwindow.cpp:530
+#: isoimagewriter/mainwindow.cpp:536
 #, kde-format
 msgid ""
 "The selected disk is of unknown size, please check the image will fit before "
@@ -457,12 +469,12 @@ msgstr ""
 "\n"
 "イメージのサイズ: %1 (%2 b)"
 
-#: isoimagewriter/mainwindow.cpp:541 isoimagewriter/mainwindow.cpp:601
+#: isoimagewriter/mainwindow.cpp:547 isoimagewriter/mainwindow.cpp:607
 #, kde-format
 msgid "Error"
 msgstr "エラー"
 
-#: isoimagewriter/mainwindow.cpp:542
+#: isoimagewriter/mainwindow.cpp:548
 #, kde-format
 msgid ""
 "The image is larger than your selected device!\n"
@@ -475,22 +487,22 @@ msgstr ""
 "イメージのサイズ: %1 (%2 b)\n"
 "ディスクのサイズ: %3 (%4 b)"
 
-#: isoimagewriter/mainwindow.cpp:629
+#: isoimagewriter/mainwindow.cpp:635
 #, kde-format
 msgid "The ISO image is valid"
 msgstr "ISO イメージは有効です"
 
-#: isoimagewriter/mainwindow.cpp:636
+#: isoimagewriter/mainwindow.cpp:642
 #, kde-format
 msgid "Could not find the key to verify the ISO image"
 msgstr "ISO イメージを検証するための鍵が見つかりませんでした"
 
-#: isoimagewriter/mainwindow.cpp:638
+#: isoimagewriter/mainwindow.cpp:644
 #, kde-format
 msgid "Could not verify ISO image"
 msgstr "ISO イメージを検証できませんでした"
 
-#: isoimagewriter/mainwindow.cpp:639
+#: isoimagewriter/mainwindow.cpp:645
 #, kde-format
 msgid "ISO Verification failed"
 msgstr "ISO 検証が失敗しました"

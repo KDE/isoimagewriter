@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: isoimagewriter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-28 00:48+0000\n"
+"POT-Creation-Date: 2026-12-17 01:04+0000\n"
 "PO-Revision-Date: 2026-08-04 06:53+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -287,37 +287,37 @@ msgstr "Jonathan Riddell"
 msgid "ISO file to open"
 msgstr "要開啟的 ISO 映像檔"
 
-#: isoimagewriter/mainwindow.cpp:85
+#: isoimagewriter/mainwindow.cpp:86
 #, kde-format
 msgid "KDE ISO Image Writer"
 msgstr "KDE ISO 映像檔寫入工具"
 
-#: isoimagewriter/mainwindow.cpp:85
+#: isoimagewriter/mainwindow.cpp:86
 #, kde-format
 msgid "A quick and simple way to create a bootable USB drive."
 msgstr "快速且簡單地建立可開機的 USB 磁碟。"
 
-#: isoimagewriter/mainwindow.cpp:113
+#: isoimagewriter/mainwindow.cpp:114
 #, kde-format
 msgid "Path to ISO image..."
 msgstr "到 ISO 映像檔的路徑……"
 
-#: isoimagewriter/mainwindow.cpp:124
+#: isoimagewriter/mainwindow.cpp:125
 #, kde-format
 msgid "Create"
 msgstr "建立"
 
-#: isoimagewriter/mainwindow.cpp:144
+#: isoimagewriter/mainwindow.cpp:145
 #, kde-format
 msgid "ISO image:"
 msgstr "ISO 映像檔："
 
-#: isoimagewriter/mainwindow.cpp:147
+#: isoimagewriter/mainwindow.cpp:148
 #, kde-format
 msgid "USB drive:"
 msgstr "USB 磁碟機："
 
-#: isoimagewriter/mainwindow.cpp:165
+#: isoimagewriter/mainwindow.cpp:166
 #, kde-format
 msgid ""
 "Everything on the USB drive will be overwritten.\n"
@@ -328,28 +328,28 @@ msgstr ""
 "\n"
 "您想要繼續嗎？"
 
-#: isoimagewriter/mainwindow.cpp:171
+#: isoimagewriter/mainwindow.cpp:172
 #, kde-format
 msgid "Downloading %1..."
 msgstr "正在下載 %1..."
 
-#: isoimagewriter/mainwindow.cpp:184 isoimagewriter/mainwindow.cpp:222
+#: isoimagewriter/mainwindow.cpp:185 isoimagewriter/mainwindow.cpp:223
 #, kde-format
 msgctxt "Progress percent value"
 msgid "%p%"
 msgstr "%p%"
 
-#: isoimagewriter/mainwindow.cpp:190
+#: isoimagewriter/mainwindow.cpp:191
 #, kde-format
 msgid "Abort"
 msgstr "中止"
 
-#: isoimagewriter/mainwindow.cpp:193
+#: isoimagewriter/mainwindow.cpp:194
 #, kde-format
 msgid "Continue"
 msgstr "繼續"
 
-#: isoimagewriter/mainwindow.cpp:215
+#: isoimagewriter/mainwindow.cpp:216
 #, kde-format
 msgid ""
 "Your USB drive is being created.\n"
@@ -361,77 +361,89 @@ msgstr ""
 "\n"
 "取決於 ISO 映像檔的大小與傳輸速度，這可能需要一點時間。"
 
-#: isoimagewriter/mainwindow.cpp:223
+#: isoimagewriter/mainwindow.cpp:224
 #, kde-format
 msgid "Cancel"
 msgstr "取消"
 
-#: isoimagewriter/mainwindow.cpp:239
+#: isoimagewriter/mainwindow.cpp:240
 #, kde-format
 msgid "Your live USB flash drive is now complete and ready to use!"
 msgstr "您的 live USB 快閃磁碟機現在已可使用！"
 
-#: isoimagewriter/mainwindow.cpp:246
+#: isoimagewriter/mainwindow.cpp:247
 #, kde-format
 msgid "Back"
 msgstr "返回"
 
-#: isoimagewriter/mainwindow.cpp:249
+#: isoimagewriter/mainwindow.cpp:250
 #, kde-format
 msgid "Close"
 msgstr "關閉"
 
-#: isoimagewriter/mainwindow.cpp:274
+#: isoimagewriter/mainwindow.cpp:275
 #, kde-format
 msgid "Failed to open the image file:"
 msgstr "無法開啟映像檔案："
 
-#: isoimagewriter/mainwindow.cpp:289
+#: isoimagewriter/mainwindow.cpp:290
 #, kde-format
 msgid "Verifying ISO image"
 msgstr "正在驗證 ISO 映像檔"
 
-#: isoimagewriter/mainwindow.cpp:369
+#: isoimagewriter/mainwindow.cpp:370
 #, kde-format
 msgid "Please plug in a USB drive"
 msgstr "請插入 USB 磁碟機"
 
-#: isoimagewriter/mainwindow.cpp:461
+#: isoimagewriter/mainwindow.cpp:385
+#, fuzzy, kde-format
+#| msgid "Please plug in a USB drive"
+msgid "Wiping a USB drive"
+msgstr "請插入 USB 磁碟機"
+
+#: isoimagewriter/mainwindow.cpp:385
+#, fuzzy, kde-format
+#| msgid "Write an ISO Image to a USB Disk"
+msgid "Writing an image to a USB drive"
+msgstr "將 ISO 映像檔寫入 USB 磁碟"
+
+#: isoimagewriter/mainwindow.cpp:467
 #, kde-format
 msgid "Cancel?"
 msgstr "要取消嗎？"
 
-#: isoimagewriter/mainwindow.cpp:462
+#: isoimagewriter/mainwindow.cpp:468
 #, kde-format
 msgid "Writing is in progress, abort it?"
 msgstr "正在寫入資料，確認中止？"
 
-#: isoimagewriter/mainwindow.cpp:478
+#: isoimagewriter/mainwindow.cpp:484
 #, kde-format
 msgid "Disk Images (%1)"
 msgstr "磁碟映像檔 (%1)"
 
-#: isoimagewriter/mainwindow.cpp:479
+#: isoimagewriter/mainwindow.cpp:485
 #, kde-format
 msgid "All Files (%1)"
 msgstr "所有檔案 (%1)"
 
-#: isoimagewriter/mainwindow.cpp:480
+#: isoimagewriter/mainwindow.cpp:486
 #, kde-format
 msgid "Select image to flash"
 msgstr "選擇要寫入的映像檔"
 
-#: isoimagewriter/mainwindow.cpp:510
+#: isoimagewriter/mainwindow.cpp:516
 #, kde-format
 msgid "Downloading ISO image"
 msgstr "正在下載 ISO 映像檔"
 
-#: isoimagewriter/mainwindow.cpp:529
+#: isoimagewriter/mainwindow.cpp:535
 #, kde-format
 msgid "Unknown Disk Size"
 msgstr "未知裝置大小"
 
-#: isoimagewriter/mainwindow.cpp:530
+#: isoimagewriter/mainwindow.cpp:536
 #, kde-format
 msgid ""
 "The selected disk is of unknown size, please check the image will fit before "
@@ -443,12 +455,12 @@ msgstr ""
 "\n"
 "映像檔大小：%1（%2 b）"
 
-#: isoimagewriter/mainwindow.cpp:541 isoimagewriter/mainwindow.cpp:601
+#: isoimagewriter/mainwindow.cpp:547 isoimagewriter/mainwindow.cpp:607
 #, kde-format
 msgid "Error"
 msgstr "錯誤"
 
-#: isoimagewriter/mainwindow.cpp:542
+#: isoimagewriter/mainwindow.cpp:548
 #, kde-format
 msgid ""
 "The image is larger than your selected device!\n"
@@ -461,22 +473,22 @@ msgstr ""
 "圖片大小：%1 (%2 b)\n"
 "磁碟大小：%3 (%4 b)"
 
-#: isoimagewriter/mainwindow.cpp:629
+#: isoimagewriter/mainwindow.cpp:635
 #, kde-format
 msgid "The ISO image is valid"
 msgstr "ISO 映像檔有效"
 
-#: isoimagewriter/mainwindow.cpp:636
+#: isoimagewriter/mainwindow.cpp:642
 #, kde-format
 msgid "Could not find the key to verify the ISO image"
 msgstr "無法找到驗證 ISO 映像檔用的金鑰"
 
-#: isoimagewriter/mainwindow.cpp:638
+#: isoimagewriter/mainwindow.cpp:644
 #, kde-format
 msgid "Could not verify ISO image"
 msgstr "無法驗證 ISO 映像檔"
 
-#: isoimagewriter/mainwindow.cpp:639
+#: isoimagewriter/mainwindow.cpp:645
 #, kde-format
 msgid "ISO Verification failed"
 msgstr "ISO 映像檔驗證失敗"
