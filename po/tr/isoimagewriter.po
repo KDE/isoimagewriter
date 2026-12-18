@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: isoimagewriter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:04+0000\n"
-"PO-Revision-Date: 2026-07-28 21:06+0300\n"
+"PO-Revision-Date: 2026-12-17 21:19+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.2\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -396,16 +396,14 @@ msgid "Please plug in a USB drive"
 msgstr "Lütfen bir USB sürücüsü takın"
 
 #: isoimagewriter/mainwindow.cpp:385
-#, fuzzy, kde-format
-#| msgid "Please plug in a USB drive"
+#, kde-format
 msgid "Wiping a USB drive"
-msgstr "Lütfen bir USB sürücüsü takın"
+msgstr "Bir USB sürücüsü siliniyor…"
 
 #: isoimagewriter/mainwindow.cpp:385
-#, fuzzy, kde-format
-#| msgid "Write an ISO Image to a USB Disk"
+#, kde-format
 msgid "Writing an image to a USB drive"
-msgstr "ISO kalıplarını USB belleklere yazın"
+msgstr "Bir kapı, bir USB belleğe yazılıyor…"
 
 #: isoimagewriter/mainwindow.cpp:467
 #, kde-format

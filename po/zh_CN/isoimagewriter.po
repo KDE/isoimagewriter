@@ -395,16 +395,14 @@ msgid "Please plug in a USB drive"
 msgstr "请插入 USB 驱动器"
 
 #: isoimagewriter/mainwindow.cpp:385
-#, fuzzy, kde-format
-#| msgid "Please plug in a USB drive"
+#, kde-format
 msgid "Wiping a USB drive"
-msgstr "请插入 USB 驱动器"
+msgstr "正在擦除 USB 驱动器"
 
 #: isoimagewriter/mainwindow.cpp:385
-#, fuzzy, kde-format
-#| msgid "Write an ISO Image to a USB Disk"
+#, kde-format
 msgid "Writing an image to a USB drive"
-msgstr "将 ISO 镜像写入 USB 盘"
+msgstr "正在写入镜像到 USB 驱动器"
 
 #: isoimagewriter/mainwindow.cpp:467
 #, kde-format

@@ -6,16 +6,16 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:04+0000\n"
-"PO-Revision-Date: 2026-09-05 19:22+0200\n"
-"Last-Translator: Luc Castermans <luc.castermans@gmail.com>\n"
-"Language-Team: Dutch <kde-i18n-nl@kde.org>\n"
+"PO-Revision-Date: 2026-12-17 17:56+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -408,16 +408,14 @@ msgid "Please plug in a USB drive"
 msgstr "Plug een USB-apparaat in"
 
 #: isoimagewriter/mainwindow.cpp:385
-#, fuzzy, kde-format
-#| msgid "Please plug in a USB drive"
+#, kde-format
 msgid "Wiping a USB drive"
-msgstr "Plug een USB-apparaat in"
+msgstr "Een USB-apparaat wissen"
 
 #: isoimagewriter/mainwindow.cpp:385
-#, fuzzy, kde-format
-#| msgid "Write an ISO Image to a USB Disk"
+#, kde-format
 msgid "Writing an image to a USB drive"
-msgstr "Schrijf ISO-bestand naar USB-apparaat"
+msgstr "Een image wordt naar een USB-apparaat geschreven."
 
 #: isoimagewriter/mainwindow.cpp:467
 #, kde-format

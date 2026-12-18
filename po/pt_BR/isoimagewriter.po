@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:04+0000\n"
-"PO-Revision-Date: 2026-07-28 07:34-0300\n"
+"PO-Revision-Date: 2026-12-17 07:49-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -58,12 +58,12 @@ msgstr "Falha ao abrir o dispositivo de compressão: %1"
 #: isoimagewriter/imagewriter.cpp:122
 #, kde-format
 msgid "Failed to open the drive %1"
-msgstr "Falha ao abrir a unidade %1"
+msgstr "Falha ao abrir o pendrive %1"
 
 #: isoimagewriter/imagewriter.cpp:129
 #, kde-format
 msgid "Failed to unmount the drive %1"
-msgstr "Falha ao desmontar a unidade %1"
+msgstr "Falha ao desmontar o pendrive %1"
 
 #: isoimagewriter/imagewriter.cpp:146
 #, kde-format
@@ -161,7 +161,7 @@ msgid ""
 "USB Disk\"."
 msgstr ""
 "Para poder armazenar dados neste dispositivo novamente, use o botão "
-"\"Formatar pen drive USB\""
+"\"Formatar disco USB\""
 
 #: isoimagewriter/isoverifier.cpp:62
 #, kde-format
@@ -265,7 +265,7 @@ msgstr "Gravador de imagem ISO"
 #: isoimagewriter/mainapplication.cpp:29
 #, kde-format
 msgid "Write an ISO Image to a USB Disk"
-msgstr "Grave uma imagem ISO em um pen drive USB"
+msgstr "Grave uma imagem ISO em um disco USB"
 
 #: isoimagewriter/mainapplication.cpp:31
 #, kde-format
@@ -304,7 +304,7 @@ msgstr "Gravador de imagem ISO do KDE"
 #: isoimagewriter/mainwindow.cpp:86
 #, kde-format
 msgid "A quick and simple way to create a bootable USB drive."
-msgstr "Uma forma rápida e simples para criar pen drives USB inicializáveis."
+msgstr "Uma forma rápida e simples para criar pendrives USB inicializáveis."
 
 #: isoimagewriter/mainwindow.cpp:114
 #, kde-format
@@ -324,7 +324,7 @@ msgstr "Imagem ISO:"
 #: isoimagewriter/mainwindow.cpp:148
 #, kde-format
 msgid "USB drive:"
-msgstr "Pen drive USB:"
+msgstr "Pendrive USB:"
 
 #: isoimagewriter/mainwindow.cpp:166
 #, kde-format
@@ -333,7 +333,7 @@ msgid ""
 "\n"
 "Do you want to continue?"
 msgstr ""
-"Tudo que está no pen drive USB será sobrescrito.\n"
+"Tudo que está no pendrive USB será sobrescrito.\n"
 "\n"
 "Deseja continuar?"
 
@@ -366,7 +366,7 @@ msgid ""
 "This may take some time depending on the size of the ISO image file and the "
 "transfer speed."
 msgstr ""
-"Seu pen drive USB está sendo criado.\n"
+"Seu pendrive USB está sendo criado.\n"
 "\n"
 "Isto pode levar algum tempo dependendo do tamanho do arquivo da imagem ISO e "
 "da velocidade de transferência."
@@ -379,7 +379,7 @@ msgstr "Cancelar"
 #: isoimagewriter/mainwindow.cpp:240
 #, kde-format
 msgid "Your live USB flash drive is now complete and ready to use!"
-msgstr "Seu pen drive USB está completo e pronto para usar!"
+msgstr "Seu pendrive USB está completo e pronto para usar!"
 
 #: isoimagewriter/mainwindow.cpp:247
 #, kde-format
@@ -404,19 +404,17 @@ msgstr "Verificando a imagem ISO"
 #: isoimagewriter/mainwindow.cpp:370
 #, kde-format
 msgid "Please plug in a USB drive"
-msgstr "Conecte um pen drive USB"
+msgstr "Conecte um pendrive USB"
 
 #: isoimagewriter/mainwindow.cpp:385
-#, fuzzy, kde-format
-#| msgid "Please plug in a USB drive"
+#, kde-format
 msgid "Wiping a USB drive"
-msgstr "Conecte um pen drive USB"
+msgstr "Apagando um pendrive USB"
 
 #: isoimagewriter/mainwindow.cpp:385
-#, fuzzy, kde-format
-#| msgid "Write an ISO Image to a USB Disk"
+#, kde-format
 msgid "Writing an image to a USB drive"
-msgstr "Grave uma imagem ISO em um pen drive USB"
+msgstr "Gravando uma imagem ISO em um pendrive USB"
 
 #: isoimagewriter/mainwindow.cpp:467
 #, kde-format
@@ -482,7 +480,7 @@ msgstr ""
 "A imagem é maior que o dispositivo selecionado!\n"
 "\n"
 "Tamanho da imagem: %1 (%2 b)\n"
-"Tamanho do pen drive: %3 (%4 b)"
+"Tamanho do pendrive: %3 (%4 b)"
 
 #: isoimagewriter/mainwindow.cpp:635
 #, kde-format

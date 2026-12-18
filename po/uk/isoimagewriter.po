@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: isoimagewriter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:04+0000\n"
-"PO-Revision-Date: 2026-07-28 08:39+0300\n"
+"PO-Revision-Date: 2026-12-17 18:47+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -412,16 +412,14 @@ msgid "Please plug in a USB drive"
 msgstr "Будь ласка, з'єднайте пристрій USB"
 
 #: isoimagewriter/mainwindow.cpp:385
-#, fuzzy, kde-format
-#| msgid "Please plug in a USB drive"
+#, kde-format
 msgid "Wiping a USB drive"
-msgstr "Будь ласка, з'єднайте пристрій USB"
+msgstr "Витирання диска USB"
 
 #: isoimagewriter/mainwindow.cpp:385
-#, fuzzy, kde-format
-#| msgid "Write an ISO Image to a USB Disk"
+#, kde-format
 msgid "Writing an image to a USB drive"
-msgstr "Програма для запису образів ISO на флешки USB"
+msgstr "Записування образу на диск USB"
 
 #: isoimagewriter/mainwindow.cpp:467
 #, kde-format
