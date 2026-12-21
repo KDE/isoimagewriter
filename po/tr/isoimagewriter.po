@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: isoimagewriter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:04+0000\n"
-"PO-Revision-Date: 2026-12-17 21:19+0300\n"
+"PO-Revision-Date: 2026-12-20 13:34+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -35,12 +35,12 @@ msgstr "Hata kodu: %1"
 #: isoimagewriter/imagewriter.cpp:61
 #, kde-format
 msgid "Failed to allocate memory for buffer:"
-msgstr "Arabellek ayrılamadı:"
+msgstr "Ara bellek ayrılamadı:"
 
 #: isoimagewriter/imagewriter.cpp:65
 #, kde-format
 msgid "Failed to allocate memory for buffer."
-msgstr "Arabellek ayrılamadı."
+msgstr "Ara bellek ayrılamadı."
 
 #: isoimagewriter/imagewriter.cpp:79
 #, kde-format
@@ -100,7 +100,7 @@ msgstr ""
 "Hedef aygıt %1 açılamadı:\n"
 "%2\n"
 "Aygıt şu anda kullanımda gibi görünüyor. Onu kullanan programları kapatın ve "
-"bağlantısını kesin veya bu aygıttan önyüklenmemiş bir sistemden yazma "
+"bağlantısını kesin veya bu aygıttan ön yüklenmemiş bir sistemden yazma "
 "işlemini gerçekleştirin."
 
 #: isoimagewriter/imagewriter.cpp:215
@@ -293,7 +293,7 @@ msgstr "KDE ISO Kalıbı Yazıcısı"
 #: isoimagewriter/mainwindow.cpp:86
 #, kde-format
 msgid "A quick and simple way to create a bootable USB drive."
-msgstr "Önyüklenebilir bir USB sürücüsü oluşturmanın tez ve kolay bir yolu."
+msgstr "Ön yüklenebilir bir USB sürücüsü oluşturmanın tez ve kolay bir yolu."
 
 #: isoimagewriter/mainwindow.cpp:114
 #, kde-format
