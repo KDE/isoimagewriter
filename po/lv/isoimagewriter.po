@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: isoimagewriter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:04+0000\n"
-"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"PO-Revision-Date: 2026-12-20 10:32+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -406,16 +406,14 @@ msgid "Please plug in a USB drive"
 msgstr "Pievienojiet USB zibatmiņu"
 
 #: isoimagewriter/mainwindow.cpp:385
-#, fuzzy, kde-format
-#| msgid "Please plug in a USB drive"
+#, kde-format
 msgid "Wiping a USB drive"
-msgstr "Pievienojiet USB zibatmiņu"
+msgstr "USB diska notīrīšana"
 
 #: isoimagewriter/mainwindow.cpp:385
-#, fuzzy, kde-format
-#| msgid "Write an ISO Image to a USB Disk"
+#, kde-format
 msgid "Writing an image to a USB drive"
-msgstr "Rakstīt ISO tēlu USB diskā"
+msgstr "Tēla rakstīšana USB diskā"
 
 #: isoimagewriter/mainwindow.cpp:467
 #, kde-format
